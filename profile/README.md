@@ -4,37 +4,27 @@
 
 # Sunny Stalls
 
-**A cozy match-3 game set in a Brazilian street market, currently in development.**
+A match-3 puzzle game set in a Brazilian street market (*feira livre*), built in Godot 4.5.1 and currently in pre-release development.
 
-Grow your market stall by stall: match fruit, serve neighbors, complete orders
-and build a fair that grows with every star you earn. Short sessions, no
-pressure clock, made to play at your own pace.
+Match fruit on an 8×9 board, fill orders for neighborhood regulars, harvest trees and renovate landmarks in **Meu Pomar**, and decorate your stall as you move across 67 neighborhoods. Levels run on move counts rather than a countdown timer, and the game works 100% offline with zero trackers, ads, or lives timers.
 
 ---
 
 ## Status
 
-Sunny Stalls is **in active development** and not released yet. There is no
-public download, no store listing and no launch date to announce. When there
-is something real to show, it will be announced here first.
+Sunny Stalls (`v0.384.0`) is in active pre-release development and is not on Google Play or the App Store yet. Official store links will be posted here and on [sunnystalls.com](https://sunnystalls.com) once the release build is ready.
 
-## About the game
+## What is in the game
 
-- **Cozy solo campaign** — match-3 levels across market neighborhoods, with
-  varied goals: collect fruit, clear marked cells, fill neighbor orders,
-  break ice, chain orders and more.
-- **A market that grows** — stars and upgrades visibly build up your fair,
-  stall by stall.
-- **Made in Brazil** — Brazilian street-market theme, original art and music,
-  built from scratch.
-- **Many languages** — the game is being developed with localization from the
-  start, including right-to-left languages.
+- 1,000 solo levels across 67 themed neighborhoods with customer fruit orders, ice tiles, multi-step crates, flowers, lanterns, and optional hard stages.
+- Playable **Meu Pomar** courtyard where fruit cleared during matches feeds orchard trees and stars renovate six landmarks in three architectural styles.
+- Original painted Brazilian market artwork, custom UI kit, and acoustic Brazilian guitar, accordion, and percussion tracks.
+- Offline local saves with zero Android permissions and built-in localization tables (led by Brazilian Portuguese and English for launch).
 
-## Repositories
+## Public pages
 
-The game itself is developed in a private repository while it is not
-released. This organization will host the public pieces as they become real:
-site, support and release information.
+- Showcase, privacy, terms, and support mirror: [sunny-stalls-app.github.io](https://sunny-stalls-app.github.io)
+- Contact: `support@sunnystalls.com`
 
 ---
 
